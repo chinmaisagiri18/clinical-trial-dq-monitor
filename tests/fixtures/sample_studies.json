@@ -1,0 +1,4047 @@
+{
+ "_note": "SYNTHETIC studies shaped like ClinicalTrials.gov API v2 responses, with planted issues. For tests and CI only; sponsors are fictional.",
+ "studies": [
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04000000",
+     "briefTitle": "A Phase 3 Study of Drug X0 in Type 2 Diabetes"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2012-01-01"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2014-01-01",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2014-01-01",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2012-01-01"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2015-01-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Northwind Biopharma",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 100,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Type 2 Diabetes"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X0"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04000137",
+     "briefTitle": "A Phase 3 Study of Drug X1 in Breast Cancer"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2013-02-02"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2016-08",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2016-08",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2013-02-02"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2017-02-15"
+     },
+     "resultsFirstPostDateStruct": {
+      "date": "2017-06-01"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Contoso Therapeutics",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ]
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Breast Cancer"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X1"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04000274",
+     "briefTitle": "A Phase 3 Study of Drug X2 in Sepsis"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2014-03-03"
+     },
+     "completionDateStruct": {
+      "date": "2018-03",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2014-03-03"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2019-03-15"
+     },
+     "resultsFirstPostDateStruct": {
+      "date": "2019-06-01"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Fabrikam Pharma",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 126,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Sepsis"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X2"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04000411",
+     "briefTitle": "A Phase 3 Study of Drug X3 in Hypertension"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2015-04-04"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2017-10",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2010-01-01",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2015-04-04"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2018-04-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "State University Medical Center",
+      "class": "OTHER"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 139,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Hypertension"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X3"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04000548",
+     "briefTitle": "A Phase 3 Study of Drug X4 in Major Depressive Disorder"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2016-05-05"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2019-05-05",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2019-05-05",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2016-05-05"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2020-05-15"
+     },
+     "resultsFirstPostDateStruct": {
+      "date": "2020-06-01"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "National Cancer Institute (NCI)",
+      "class": "NIH"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 152,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Major Depressive Disorder"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X4"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04000685",
+     "briefTitle": "A Phase 3 Study of Drug X5 in COVID-19"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2017-06-06"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2019-05",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2021-12",
+      "type": "ESTIMATED"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2017-06-06"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2019-02-01"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Globex Research Network",
+      "class": "NETWORK"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 165,
+      "type": "ESTIMATED"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "COVID-19"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X5"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04000822",
+     "briefTitle": "A Phase 3 Study of Drug X6 in Type 2 Diabetes"
+    },
+    "statusModule": {
+     "overallStatus": "ACTIVE_NOT_RECRUITING",
+     "startDateStruct": {
+      "date": "2018-07-07"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2020-07",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2020-07",
+      "type": "ESTIMATED"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2018-07-07"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2021-07-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Northwind Biopharma",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 178,
+      "type": "ESTIMATED"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Type 2 Diabetes"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X6"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04000959",
+     "briefTitle": "A Phase 3 Study of Drug X7 in Breast Cancer"
+    },
+    "statusModule": {
+     "overallStatus": "TERMINATED",
+     "startDateStruct": {
+      "date": "2019-08-08"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2022-02",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2022-02",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2019-08-08"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2023-08-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Contoso Therapeutics",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 191,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Breast Cancer"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X7"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04001096",
+     "briefTitle": "A Phase 3 Study of Drug X8 in Sepsis"
+    },
+    "statusModule": {
+     "overallStatus": "NOT_YET_RECRUITING",
+     "startDateStruct": {
+      "date": "2020-09-09"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2024-09-09",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2024-09-09",
+      "type": "ESTIMATED"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2020-09-09"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2025-09-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Fabrikam Pharma",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 204,
+      "type": "ESTIMATED"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Sepsis"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X8"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04001233",
+     "briefTitle": "A Phase 3 Study of Drug X9 in Hypertension"
+    },
+    "statusModule": {
+     "overallStatus": "WITHDRAWN",
+     "startDateStruct": {
+      "date": "2021-10-10"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2023-04",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2023-04",
+      "type": "ESTIMATED"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2021-10-10"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2024-01-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "State University Medical Center",
+      "class": "OTHER"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 217,
+      "type": "ESTIMATED"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Hypertension"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X9"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04001370",
+     "briefTitle": "A Phase 3 Study of Drug X10 in Major Depressive Disorder"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2022-11-11"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2025-11",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2025-11",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2022-11-11"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2026-02-15"
+     },
+     "resultsFirstPostDateStruct": {
+      "date": "2026-06-01"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "National Cancer Institute (NCI)",
+      "class": "NIH"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 230,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Major Depressive Disorder"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X10"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04001507",
+     "briefTitle": "A Phase 3 Study of Drug X11 in COVID-19"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2012-12-12"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2016-06",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2016-06",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2012-12-12"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2017-03-15"
+     },
+     "resultsFirstPostDateStruct": {
+      "date": "2017-06-01"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Globex Research Network",
+      "class": "NETWORK"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 243,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "COVID-19"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X11"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04001644",
+     "briefTitle": "A Phase 3 Study of Drug X12 in Type 2 Diabetes"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2013-01-13"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2015-01-13",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2015-01-13",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2013-01-13"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2016-04-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Northwind Biopharma",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 256,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Type 2 Diabetes"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X12"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04001781",
+     "briefTitle": "A Phase 3 Study of Drug X13 in Breast Cancer"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2014-02-14"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2017-08",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2017-08",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2014-02-14"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2018-05-15"
+     },
+     "resultsFirstPostDateStruct": {
+      "date": "2018-06-01"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Contoso Therapeutics",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 269,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Breast Cancer"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X13"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04001918",
+     "briefTitle": "A Phase 3 Study of Drug X14 in Sepsis"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2015-03-15"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2019-03",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2019-03",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2015-03-15"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2020-06-15"
+     },
+     "resultsFirstPostDateStruct": {
+      "date": "2020-06-01"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Fabrikam Pharma",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 282,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Sepsis"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X14"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04002055",
+     "briefTitle": "A Phase 3 Study of Drug X15 in Hypertension"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2016-04-16"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2018-10",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2018-10",
+      "type": "ESTIMATED"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2016-04-16"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2019-07-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "State University Medical Center",
+      "class": "OTHER"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 0,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Hypertension"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X15"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04002192",
+     "briefTitle": "A Phase 3 Study of Drug X16 in Major Depressive Disorder"
+    },
+    "statusModule": {
+     "overallStatus": "ACTIVE_NOT_RECRUITING",
+     "startDateStruct": {
+      "date": "2017-05-17"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2020-05-17",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2020-05-17",
+      "type": "ESTIMATED"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2017-05-17"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2021-08-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "National Cancer Institute (NCI)",
+      "class": "NIH"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 308,
+      "type": "ESTIMATED"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Major Depressive Disorder"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X16"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04002329",
+     "briefTitle": "A Phase 3 Study of Drug X17 in COVID-19"
+    },
+    "statusModule": {
+     "overallStatus": "TERMINATED",
+     "startDateStruct": {
+      "date": "2018-06-18"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2022-12",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2022-12",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2018-06-18"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2023-09-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Globex Research Network",
+      "class": "NETWORK"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 321,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "COVID-19"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X17"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04002466",
+     "briefTitle": "A Phase 3 Study of Drug X18 in Type 2 Diabetes"
+    },
+    "statusModule": {
+     "overallStatus": "NOT_YET_RECRUITING",
+     "startDateStruct": {
+      "date": "2019-07-19"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2021-07",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2021-07",
+      "type": "ESTIMATED"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2019-07-19"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2022-01-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Northwind Biopharma",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 334,
+      "type": "ESTIMATED"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Type 2 Diabetes"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X18"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04002603",
+     "briefTitle": "A Phase 3 Study of Drug X19 in Breast Cancer"
+    },
+    "statusModule": {
+     "overallStatus": "WITHDRAWN",
+     "startDateStruct": {
+      "date": "2020-08-20"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2023-02",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2023-02",
+      "type": "ESTIMATED"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2020-08-20"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2024-02-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Contoso Therapeutics",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 347,
+      "type": "ESTIMATED"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Breast Cancer"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X19"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04002740",
+     "briefTitle": "A Phase 3 Study of Drug X20 in Sepsis"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2021-09-21"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2025-09-21",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2025-09-21",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2021-09-21"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2026-03-15"
+     },
+     "resultsFirstPostDateStruct": {
+      "date": "2026-06-01"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Fabrikam Pharma",
+      "class": null
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 360,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Sepsis"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X20"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04002877",
+     "briefTitle": "A Phase 3 Study of Drug X21 in Hypertension"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2022-10-22"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2024-04",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2024-04",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2022-10-22"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2025-04-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "State University Medical Center",
+      "class": "OTHER"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 373,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Hypertension"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X21"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04003014",
+     "briefTitle": "A Phase 3 Study of Drug X22 in Major Depressive Disorder"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2012-11-23"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2015-11",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2015-11",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2012-11-23"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2016-05-15"
+     },
+     "resultsFirstPostDateStruct": {
+      "date": "2016-06-01"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "National Cancer Institute (NCI)",
+      "class": "NIH"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 386,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Major Depressive Disorder"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X22"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04003151",
+     "briefTitle": "A Phase 3 Study of Drug X23 in COVID-19"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2013-12-24"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2017-06",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2017-06",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2013-12-24"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2018-06-15"
+     },
+     "resultsFirstPostDateStruct": {
+      "date": "2018-06-01"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Globex Research Network",
+      "class": "NETWORK"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 399,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "COVID-19"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X23"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04003288",
+     "briefTitle": "A Phase 3 Study of Drug X24 in Type 2 Diabetes"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2014-01-25"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2016-01-25",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2016-01-25",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2014-01-25"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2017-07-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Northwind Biopharma",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 412,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Type 2 Diabetes"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X24"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04003425",
+     "briefTitle": "A Phase 3 Study of Drug X25 in Breast Cancer"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2015-02-26"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2018-08",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2018-08",
+      "type": "ESTIMATED"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2015-02-26"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2019-08-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Contoso Therapeutics",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 425,
+      "type": "ESTIMATED"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Breast Cancer"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X25"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04003562",
+     "briefTitle": "A Phase 3 Study of Drug X26 in Sepsis"
+    },
+    "statusModule": {
+     "overallStatus": "ACTIVE_NOT_RECRUITING",
+     "startDateStruct": {
+      "date": "2016-03-27"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2020-03",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2020-03",
+      "type": "ESTIMATED"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2016-03-27"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2021-09-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Fabrikam Pharma",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 438,
+      "type": "ESTIMATED"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Sepsis"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X26"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04003699",
+     "briefTitle": "A Phase 3 Study of Drug X27 in Hypertension"
+    },
+    "statusModule": {
+     "overallStatus": "TERMINATED",
+     "startDateStruct": {
+      "date": "2017-04-01"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2019-10",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2019-10",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2017-04-01"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2020-01-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "State University Medical Center",
+      "class": "OTHER"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 451,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Hypertension"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X27"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04003836",
+     "briefTitle": "A Phase 3 Study of Drug X28 in Major Depressive Disorder"
+    },
+    "statusModule": {
+     "overallStatus": "NOT_YET_RECRUITING",
+     "startDateStruct": {
+      "date": "2018-05-02"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2021-05-02",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2021-05-02",
+      "type": "ESTIMATED"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2018-05-02"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2022-02-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "National Cancer Institute (NCI)",
+      "class": "NIH"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 464,
+      "type": "ESTIMATED"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Major Depressive Disorder"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X28"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04003973",
+     "briefTitle": "A Phase 3 Study of Drug X29 in COVID-19"
+    },
+    "statusModule": {
+     "overallStatus": "WITHDRAWN",
+     "startDateStruct": {
+      "date": "2019-06-03"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2023-12",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2023-12",
+      "type": "ESTIMATED"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2019-06-03"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2024-03-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Globex Research Network",
+      "class": "NETWORK"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 477,
+      "type": "ESTIMATED"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "COVID-19"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X29"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04004110",
+     "briefTitle": "A Phase 3 Study of Drug X30 in Type 2 Diabetes"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2020-07-04"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2022-07",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2022-07",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2020-07-04"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2023-04-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Northwind Biopharma",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 490,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Type 2 Diabetes"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X30"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04004247",
+     "briefTitle": "A Phase 3 Study of Drug X31 in Breast Cancer"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2021-08-05"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2024-02",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2024-02",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2021-08-05"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2025-05-15"
+     },
+     "resultsFirstPostDateStruct": {
+      "date": "2025-06-01"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Contoso Therapeutics",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 503,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Breast Cancer"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X31"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04004384",
+     "briefTitle": "A Phase 3 Study of Drug X32 in Sepsis"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2022-09-06"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2026-09-06",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2026-09-06",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2022-09-06"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2026-06-15"
+     },
+     "resultsFirstPostDateStruct": {
+      "date": "2027-06-01"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Fabrikam Pharma",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 516,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Sepsis"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X32"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04004521",
+     "briefTitle": "A Phase 3 Study of Drug X33 in Hypertension"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2012-10-07"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2014-04",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2014-04",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2012-10-07"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2015-07-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "State University Medical Center",
+      "class": "OTHER"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 529,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Hypertension"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X33"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04004658",
+     "briefTitle": "A Phase 3 Study of Drug X34 in Major Depressive Disorder"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2013-11-08"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2016-11",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2016-11",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2013-11-08"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2017-08-15"
+     },
+     "resultsFirstPostDateStruct": {
+      "date": "2017-06-01"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "National Cancer Institute (NCI)",
+      "class": "NIH"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 542,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Major Depressive Disorder"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X34"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04004795",
+     "briefTitle": "A Phase 3 Study of Drug X35 in COVID-19"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2014-12-09"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2018-06",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2018-06",
+      "type": "ESTIMATED"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2014-12-09"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2019-09-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Globex Research Network",
+      "class": "NETWORK"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 555,
+      "type": "ESTIMATED"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "COVID-19"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X35"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04004932",
+     "briefTitle": "A Phase 3 Study of Drug X36 in Type 2 Diabetes"
+    },
+    "statusModule": {
+     "overallStatus": "ACTIVE_NOT_RECRUITING",
+     "startDateStruct": {
+      "date": "2015-01-10"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2017-01-10",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2017-01-10",
+      "type": "ESTIMATED"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2015-01-10"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2018-01-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Northwind Biopharma",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 568,
+      "type": "ESTIMATED"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Type 2 Diabetes"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X36"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04005069",
+     "briefTitle": "A Phase 3 Study of Drug X37 in Breast Cancer"
+    },
+    "statusModule": {
+     "overallStatus": "TERMINATED",
+     "startDateStruct": {
+      "date": "2016-02-11"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2019-08",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2019-08",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2016-02-11"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2020-02-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Contoso Therapeutics",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 581,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Breast Cancer"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X37"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04005206",
+     "briefTitle": "A Phase 3 Study of Drug X38 in Sepsis"
+    },
+    "statusModule": {
+     "overallStatus": "NOT_YET_RECRUITING",
+     "startDateStruct": {
+      "date": "2017-03-12"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2021-03",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2021-03",
+      "type": "ESTIMATED"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2017-03-12"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2022-03-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Fabrikam Pharma",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 594,
+      "type": "ESTIMATED"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Sepsis"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X38"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04005343",
+     "briefTitle": "A Phase 3 Study of Drug X39 in Hypertension"
+    },
+    "statusModule": {
+     "overallStatus": "WITHDRAWN",
+     "startDateStruct": {
+      "date": "2018-04-13"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2020-10",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2020-10",
+      "type": "ESTIMATED"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2018-04-13"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2021-04-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "State University Medical Center",
+      "class": "OTHER"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 607,
+      "type": "ESTIMATED"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Hypertension"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X39"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04005480",
+     "briefTitle": "A Phase 3 Study of Drug X40 in Major Depressive Disorder"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2019-05-14"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2022-05-14",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2022-05-14",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2019-05-14"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2023-05-15"
+     },
+     "resultsFirstPostDateStruct": {
+      "date": "2023-06-01"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "National Cancer Institute (NCI)",
+      "class": "NIH"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 620,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Major Depressive Disorder"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X40"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04005617",
+     "briefTitle": "A Phase 3 Study of Drug X41 in COVID-19"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2020-06-15"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2024-12",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2024-12",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2020-06-15"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2025-06-15"
+     },
+     "resultsFirstPostDateStruct": {
+      "date": "2025-06-01"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Globex Research Network",
+      "class": "NETWORK"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 633,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "COVID-19"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X41"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04005754",
+     "briefTitle": "A Phase 3 Study of Drug X42 in Type 2 Diabetes"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2021-07-16"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2023-07",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2023-07",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2021-07-16"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2024-07-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Northwind Biopharma",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 646,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Type 2 Diabetes"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X42"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04005891",
+     "briefTitle": "A Phase 3 Study of Drug X43 in Breast Cancer"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2022-08-17"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2025-02",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2025-02",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2022-08-17"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2026-08-15"
+     },
+     "resultsFirstPostDateStruct": {
+      "date": "2026-06-01"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Contoso Therapeutics",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 659,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Breast Cancer"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X43"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04006028",
+     "briefTitle": "A Phase 3 Study of Drug X44 in Sepsis"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2012-09-18"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2016-09-18",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2016-09-18",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2012-09-18"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2017-09-15"
+     },
+     "resultsFirstPostDateStruct": {
+      "date": "2017-06-01"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Fabrikam Pharma",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 672,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Sepsis"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X44"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04006165",
+     "briefTitle": "A Phase 3 Study of Drug X45 in Hypertension"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2013-10-19"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2015-04",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2015-04",
+      "type": "ESTIMATED"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2013-10-19"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2016-01-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "State University Medical Center",
+      "class": "OTHER"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 685,
+      "type": "ESTIMATED"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Hypertension"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X45"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04006302",
+     "briefTitle": "A Phase 3 Study of Drug X46 in Major Depressive Disorder"
+    },
+    "statusModule": {
+     "overallStatus": "ACTIVE_NOT_RECRUITING",
+     "startDateStruct": {
+      "date": "2014-11-20"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2017-11",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2017-11",
+      "type": "ESTIMATED"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2014-11-20"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2018-02-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "National Cancer Institute (NCI)",
+      "class": "NIH"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 698,
+      "type": "ESTIMATED"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Major Depressive Disorder"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X46"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04006439",
+     "briefTitle": "A Phase 3 Study of Drug X47 in COVID-19"
+    },
+    "statusModule": {
+     "overallStatus": "TERMINATED",
+     "startDateStruct": {
+      "date": "2015-12-21"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2019-06",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2019-06",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2015-12-21"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2020-03-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Globex Research Network",
+      "class": "NETWORK"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 711,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "COVID-19"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X47"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04006576",
+     "briefTitle": "A Phase 3 Study of Drug X48 in Type 2 Diabetes"
+    },
+    "statusModule": {
+     "overallStatus": "NOT_YET_RECRUITING",
+     "startDateStruct": {
+      "date": "2016-01-22"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2018-01-22",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2018-01-22",
+      "type": "ESTIMATED"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2016-01-22"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2019-04-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Northwind Biopharma",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 724,
+      "type": "ESTIMATED"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Type 2 Diabetes"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X48"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04006713",
+     "briefTitle": "A Phase 3 Study of Drug X49 in Breast Cancer"
+    },
+    "statusModule": {
+     "overallStatus": "WITHDRAWN",
+     "startDateStruct": {
+      "date": "2017-02-23"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2020-08",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2020-08",
+      "type": "ESTIMATED"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2017-02-23"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2021-05-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Contoso Therapeutics",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 737,
+      "type": "ESTIMATED"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Breast Cancer"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X49"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04006850",
+     "briefTitle": "A Phase 3 Study of Drug X50 in Sepsis"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2018-03-24"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2022-03",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2022-03",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2018-03-24"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2023-06-15"
+     },
+     "resultsFirstPostDateStruct": {
+      "date": "2023-06-01"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Fabrikam Pharma",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 750,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Sepsis"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X50"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04006987",
+     "briefTitle": "A Phase 3 Study of Drug X51 in Hypertension"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2019-04-25"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2021-10",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2021-10",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2019-04-25"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2022-07-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "State University Medical Center",
+      "class": "OTHER"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 763,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Hypertension"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X51"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04007124",
+     "briefTitle": "A Phase 3 Study of Drug X52 in Major Depressive Disorder"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2020-05-26"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2023-05-26",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2023-05-26",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2020-05-26"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2024-08-15"
+     },
+     "resultsFirstPostDateStruct": {
+      "date": "2024-06-01"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "National Cancer Institute (NCI)",
+      "class": "NIH"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 776,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Major Depressive Disorder"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X52"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04007261",
+     "briefTitle": "A Phase 3 Study of Drug X53 in COVID-19"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2021-06-27"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2025-12",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2025-12",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2021-06-27"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2026-09-15"
+     },
+     "resultsFirstPostDateStruct": {
+      "date": "2026-06-01"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Globex Research Network",
+      "class": "NETWORK"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 789,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "COVID-19"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X53"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04007398",
+     "briefTitle": "A Phase 3 Study of Drug X54 in Type 2 Diabetes"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2022-07-01"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2024-07",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2024-07",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2022-07-01"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2025-01-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Northwind Biopharma",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 802,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Type 2 Diabetes"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X54"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04007535",
+     "briefTitle": "A Phase 3 Study of Drug X55 in Breast Cancer"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2012-08-02"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2015-02",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2015-02",
+      "type": "ESTIMATED"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2012-08-02"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2016-02-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Contoso Therapeutics",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 815,
+      "type": "ESTIMATED"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Breast Cancer"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X55"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04007672",
+     "briefTitle": "A Phase 3 Study of Drug X56 in Sepsis"
+    },
+    "statusModule": {
+     "overallStatus": "ACTIVE_NOT_RECRUITING",
+     "startDateStruct": {
+      "date": "2013-09-03"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2017-09-03",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2017-09-03",
+      "type": "ESTIMATED"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2013-09-03"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2018-03-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Fabrikam Pharma",
+      "class": "INDUSTRY"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 828,
+      "type": "ESTIMATED"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Sepsis"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X56"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04007809",
+     "briefTitle": "A Phase 3 Study of Drug X57 in Hypertension"
+    },
+    "statusModule": {
+     "overallStatus": "TERMINATED",
+     "startDateStruct": {
+      "date": "2014-10-04"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2016-04",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2016-04",
+      "type": "ACTUAL"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2014-10-04"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2017-04-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "State University Medical Center",
+      "class": "OTHER"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 841,
+      "type": "ACTUAL"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Hypertension"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X57"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04007946",
+     "briefTitle": "A Phase 3 Study of Drug X58 in Major Depressive Disorder"
+    },
+    "statusModule": {
+     "overallStatus": "NOT_YET_RECRUITING",
+     "startDateStruct": {
+      "date": "2015-11-05"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2018-11",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2018-11",
+      "type": "ESTIMATED"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2015-11-05"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2019-05-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "National Cancer Institute (NCI)",
+      "class": "NIH"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 854,
+      "type": "ESTIMATED"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Major Depressive Disorder"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X58"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT04008083",
+     "briefTitle": "A Phase 3 Study of Drug X59 in COVID-19"
+    },
+    "statusModule": {
+     "overallStatus": "WITHDRAWN",
+     "startDateStruct": {
+      "date": "2016-12-06"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2020-06",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2020-06",
+      "type": "ESTIMATED"
+     },
+     "studyFirstPostDateStruct": {
+      "date": "2016-12-06"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2021-06-15"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Globex Research Network",
+      "class": "NETWORK"
+     }
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 867,
+      "type": "ESTIMATED"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "COVID-19"
+     ]
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "X59"
+      }
+     ]
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "country": "United States"
+      },
+      {
+       "country": "Germany"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  }
+ ]
+}

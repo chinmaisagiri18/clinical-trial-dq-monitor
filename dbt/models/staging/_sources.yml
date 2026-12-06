@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: studies
+        description: One full registry snapshot per load (_load_id). All columns are strings.
+        loaded_at_field: "cast(_loaded_at as timestamp)"
+        freshness:
+          warn_after: {count: 8, period: day}
+          error_after: {count: 15, period: day}

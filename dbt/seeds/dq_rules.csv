@@ -1,0 +1,9 @@
+rule_id,rule_name,dimension,severity,description
+missing_enrollment,Missing enrollment count,Completeness,medium,No enrollment count is reported.
+missing_primary_completion,Missing primary completion date,Completeness,high,No primary completion date; results deadlines cannot be computed.
+missing_sponsor_class,Missing lead sponsor class,Completeness,low,"Lead sponsor class (industry, NIH, other) is empty."
+completion_before_start,Completion before start,Validity,high,Study completion date is earlier than the start date.
+completed_with_estimated_date,Completed but date still estimated,Consistency,medium,Status is Completed but the primary completion date is still marked Estimated.
+completed_zero_enrollment,Completed with zero enrollment,Validity,medium,Status is Completed with an actual enrollment of 0.
+stale_active_status,Status likely stale,Timeliness,high,Study is still marked active more than a year after its estimated primary completion date.
+results_potentially_overdue,Results potentially overdue,Timeliness,high,"Phase 2+ interventional study with a US site, completed after Jan 18 2017, more than 12 months past primary completion, with no results posted. An approximation of FDAAA 801, not a legal determination."

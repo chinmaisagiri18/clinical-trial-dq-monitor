@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: stg_ctgov__studies
+    description: Latest registry snapshot, one row per study, typed.
+    columns:
+      - name: nct_id
+        data_tests: [unique, not_null]
+      - name: overall_status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [COMPLETED, RECRUITING, ACTIVE_NOT_RECRUITING, TERMINATED, NOT_YET_RECRUITING,
+                         WITHDRAWN, ENROLLING_BY_INVITATION, SUSPENDED, UNKNOWN, WITHHELD,
+                         NO_LONGER_AVAILABLE, AVAILABLE, APPROVED_FOR_MARKETING, TEMPORARILY_NOT_AVAILABLE]
+      - name: primary_completion_precision
+        data_tests:
+          - accepted_values:
+              arguments: {values: [day, month]}

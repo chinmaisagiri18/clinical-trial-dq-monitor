@@ -1,0 +1,29 @@
+name: ctgov_dq
+version: "1.0.0"
+config-version: 2
+profile: ctgov_dq
+
+vars:
+  # FDAAA 801: results due 12 months after primary completion for applicable trials.
+  results_due_months: 12
+  results_grace_days: 30
+  # FDAAA final rule effective date; earlier trials fall under older rules.
+  fdaaa_final_rule_date: "2017-01-18"
+  # An active study whose estimated primary completion passed this long ago is likely stale.
+  stale_status_days: 365
+
+models:
+  ctgov_dq:
+    staging:
+      +materialized: view
+      +schema: staging
+    marts:
+      +materialized: table
+      +schema: marts
+
+seeds:
+  ctgov_dq:
+    +schema: reference
+
+flags:
+  send_anonymous_usage_stats: false

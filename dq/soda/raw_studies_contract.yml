@@ -1,0 +1,64 @@
+dataset: ctgov/raw/studies
+variables:
+  LOAD_ID:
+    default: "none"
+filter: "_load_id = '${var.LOAD_ID}'"
+columns:
+  - name: nct_id
+    checks:
+      - missing:
+      - duplicate:
+      - invalid:
+          valid_format:
+            name: NCT id
+            regex: '^NCT[0-9]{8}$'
+  - name: overall_status
+    checks:
+      - missing:
+      - invalid:
+          valid_values: [COMPLETED, RECRUITING, ACTIVE_NOT_RECRUITING, TERMINATED, NOT_YET_RECRUITING,
+                         WITHDRAWN, ENROLLING_BY_INVITATION, SUSPENDED, UNKNOWN, WITHHELD,
+                         NO_LONGER_AVAILABLE, AVAILABLE, APPROVED_FOR_MARKETING, TEMPORARILY_NOT_AVAILABLE]
+  - name: lead_sponsor_class
+    checks:
+      - missing:
+          threshold:
+            metric: percent
+            must_be_less_than: 5
+  - name: enrollment_count
+    checks:
+      - missing:
+          threshold:
+            metric: percent
+            must_be_less_than: 10
+  - name: brief_title
+  - name: study_type
+  - name: phases
+  - name: enrollment_type
+  - name: lead_sponsor_name
+  - name: start_date
+  - name: primary_completion_date
+  - name: primary_completion_date_type
+  - name: completion_date
+  - name: completion_date_type
+  - name: study_first_post_date
+  - name: last_update_post_date
+  - name: results_first_post_date
+  - name: conditions
+  - name: intervention_types
+  - name: location_countries
+  - name: has_results
+  - name: _load_id
+  - name: _loaded_at
+checks:
+  - schema:
+      allow_extra_columns: true
+      allow_other_column_order: true
+  - row_count:
+      threshold:
+        must_be_greater_than: 0
+  - freshness:
+      column: _loaded_at
+      threshold:
+        unit: day
+        must_be_less_than: 8

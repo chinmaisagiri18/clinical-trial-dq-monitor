@@ -1,0 +1,7 @@
+version: 2
+seeds:
+  - name: dq_rules
+    description: Record-level data quality rules, one row per rule.
+    columns:
+      - name: rule_id
+        data_tests: [unique, not_null]

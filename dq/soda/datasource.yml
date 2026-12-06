@@ -1,0 +1,4 @@
+type: duckdb
+name: ctgov
+connection:
+  database: ${env.CTGOV_DB}

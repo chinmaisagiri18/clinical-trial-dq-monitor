@@ -1,0 +1,44 @@
+version: 2
+
+models:
+  - name: dq_study_issues
+    description: One row per study per failed record-level rule.
+    columns:
+      - name: rule_id
+        data_tests:
+          - relationships: {arguments: {to: ref('dq_rules'), field: rule_id}}
+  - name: fct_study
+    columns:
+      - name: nct_id
+        data_tests: [unique, not_null]
+      - name: sponsor_key
+        data_tests:
+          - relationships: {arguments: {to: ref('dim_sponsor'), field: sponsor_key}}
+  - name: dim_sponsor
+    columns:
+      - name: sponsor_key
+        data_tests: [unique, not_null]
+  - name: dq_load_metrics
+    description: Load-level health. These tests are the volume, duplicate and freshness monitors.
+    columns:
+      - name: row_count
+        data_tests:
+          - max_pct_change_vs_previous_load:
+              arguments: {max_pct: 20}
+      - name: duplicate_nct_ids
+        data_tests:
+          - accepted_values: {arguments: {values: [0]}}
+      - name: missing_nct_ids
+        data_tests:
+          - accepted_values: {arguments: {values: [0]}}
+      - name: loaded_at
+        data_tests:
+          - recent_load:
+              arguments: {max_days: 8}
+  - name: dq_column_null_rates
+    description: Null rate per column per load; the silent schema-drift monitor.
+    columns:
+      - name: null_pct
+        data_tests:
+          - null_rate_drift:
+              arguments: {max_points: 20}
