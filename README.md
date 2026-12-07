@@ -1,5 +1,7 @@
 # Clinical Trial Registry Data Quality Monitor
 
+**Live dashboard:** [Tableau Public](https://public.tableau.com/views/Clinical_Trial_DQ/ClinicalTrialDQDashboard)
+
 **Can you trust what ClinicalTrials.gov says about a trial, and which sponsors are late posting results?**
 
 Researchers, regulators and pharma teams read trial status, dates and results straight from the public registry. This project monitors that registry like a production data source: a weekly snapshot of every Phase 3 study, a data contract on the raw load, record-level quality rules in dbt, load-over-load monitors for volume and silent schema drift, and a fault-injection suite that proves each check actually fires.
@@ -87,7 +89,7 @@ missing primary completion date: one field behind the largest single rule failur
 
 ## Dashboard
 
-_Tableau Public link goes here._ Build guide: [tableau/README.md](tableau/README.md).
+[Open the dashboard on Tableau Public](https://public.tableau.com/views/Clinical_Trial_DQ/ClinicalTrialDQDashboard). Build guide: [tableau/README.md](tableau/README.md).
 
 ---
 
