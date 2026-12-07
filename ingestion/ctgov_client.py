@@ -2,7 +2,7 @@
 
 Docs: https://clinicaltrials.gov/data-api/api
 
-Scope is set by `filter.phase` (default Phase 3), which keeps a full pull to a
+Scope is set by `filter.advanced=AREA[Phase]PHASE3` (default Phase 3), which keeps a full pull to a
 few tens of thousands of studies. Studies are read newest-update first, so an
 incremental run stops as soon as it reaches the last watermark.
 """
@@ -60,7 +60,7 @@ class CTGovClient:
 
     def studies(self, phase: str = "PHASE3", updated_since: date | None = None) -> Iterator[dict]:
         """Yield studies, most recently updated first, until `updated_since` is passed."""
-        params = {"filter.phase": phase, "pageSize": PAGE_SIZE, "sort": "LastUpdatePostDate:desc",
+        params = {"filter.advanced": f"AREA[Phase]{phase}", "pageSize": PAGE_SIZE, "sort": "LastUpdatePostDate:desc",
                   "countTotal": "true", "format": "json"}
         page = 0
         while True:
