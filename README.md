@@ -69,16 +69,21 @@ Result on the test fixture: **8 of 8 faults caught**, each by at least one check
 
 ## Findings
 
-_Pending the first run on live registry data: `make load checks findings` writes [docs/findings.md](docs/findings.md)._ The analyses answer:
+From the first live run (50,344 Phase 3 studies; all 27 pipeline checks passed). Full detail is written to
+`docs/findings.md` by `make findings`.
 
-1. How common is each data quality issue in the registry?
-2. What share of eligible trials have results potentially overdue, by sponsor class (industry, NIH, academic and other)?
-3. Which large sponsors have the most potentially overdue results?
-4. How old are the stale "still active" records?
+- **About 1 in 10 Phase 3 records (10.3%) breaks at least one data-quality rule.** The most common issue is a
+  missing primary completion date, on 3,247 studies.
+- **13.3% of trials that look due to post results have not, by this project's rule.** It's a rule-based flag
+  ("potentially overdue"), not a legal finding.
+- **The gap is not mainly industry.** Potentially overdue rates are 23% for federal sponsors and 21% for "other"
+  sponsors (mostly universities and hospitals), against 11% for industry.
 
 ## Recommendation
 
-_Written after the findings._
+Anyone using registry dates or results status for analysis should filter on these rules first, and treat
+academic and federal studies' result status with the most caution. For the registry, the fastest win is the
+missing primary completion date: one field behind the largest single rule failure.
 
 ## Dashboard
 
